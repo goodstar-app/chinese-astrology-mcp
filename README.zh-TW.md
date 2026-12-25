@@ -257,6 +257,12 @@ RSS 訂閱：[每週運勢](https://goodstar.app/zh-TW/qizheng/weekly/feed.xml)�
 
 六個工具均為唯讀。排盤須提供公曆出生日期、時間與性別。大六壬只提供文章，不提供排盤。
 
+## GoodStar GS-1
+
+[GS-1](https://goodstar.app/gs-1?utm_source=github) 是 GoodStar 研發的專業七政四餘命理 AI，融合果老、琴堂兩派理論，兼採盡三斷法，用於撰寫年運與終身命書，並依同一張命盤回答追問。
+
+GS-1 在 [GoodStar 網站](https://goodstar.app/?utm_source=github)提供，不包含在本 MCP 之內，經 MCP 取得的命盤，由所用的 AI 解讀。
+
 ## 使用說明
 
 - 同一網路每日最多呼叫 5000 次。

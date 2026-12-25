@@ -263,6 +263,12 @@ RSS, in Chinese: [weekly forecast](https://goodstar.app/zh-CN/qizheng/weekly/fee
 
 All six tools are read-only. A chart needs a Gregorian birth date, a time and a gender. Da Liu Ren is covered by articles only. Results and articles are in Chinese, which the AI can translate. Searches should be in Chinese.
 
+## GoodStar GS-1
+
+[GS-1](https://goodstar.app/gs-1?utm_source=github) (page in Chinese) is GoodStar's specialist AI for Qi Zheng Si Yu. It combines the Guo Lao (果老) and Qin Tang (琴堂) schools with the Jin San (盡三) method of judgement. It writes yearly forecasts and life readings, and answers follow-up questions on the same chart.
+
+GS-1 is available on the [GoodStar website](https://goodstar.app/?utm_source=github) and is not part of this MCP server. Charts obtained through MCP are interpreted by the AI you use.
+
 ## Limits
 
 - Up to 5,000 calls per day from one network.
