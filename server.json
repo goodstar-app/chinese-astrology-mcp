@@ -1,0 +1,10 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "app.goodstar/chinese-astrology",
+  "title": "GoodStar Chinese Astrology",
+  "description": "BaZi, Zi Wei Dou Shu and Qi Zheng Si Yu charts, with a searchable encyclopedia citing the classics",
+  "version": "1.0.0",
+  "websiteUrl": "https://goodstar.app",
+  "repository": { "url": "https://github.com/goodstar-app/chinese-astrology-mcp", "source": "github" },
+  "remotes": [{ "type": "streamable-http", "url": "https://goodstar.app/mcp" }]
+}

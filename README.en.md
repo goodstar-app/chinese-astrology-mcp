@@ -1,0 +1,198 @@
+# GoodStar MCP: BaZi, Zi Wei Dou Shu and Qi Zheng Si Yu
+
+[简体中文](README.md)｜English
+
+**GoodStar turns your AI into an expert in Chinese astrology**
+
+GoodStar MCP provides AI tools with chart calculation for BaZi (Four Pillars of Destiny), Zi Wei Dou Shu (Purple Star Astrology) and Qi Zheng Si Yu (Seven Governors and Four Remainders), together with a searchable encyclopedia and tables of classical rules. Given a birth date, time and place, the AI obtains the chart and can assess character, career, wealth and marriage with quotations from the classical texts, citing book and volume.
+
+It works with Claude, ChatGPT, WorkBuddy, Cherry Studio, TRAE, Cursor, Dify and other tools that support MCP.
+
+| Contents | Description |
+|---|---|
+| Charts | BaZi, Zi Wei Dou Shu and Qi Zheng Si Yu, calculated in true solar time for the birthplace |
+| Encyclopedia | 179 pages that name their sources, with more being added |
+| Classical tables | 328 entries on shensha, star patterns, transformations and more, each with the original text and volume |
+| Weekly forecast | Published weekly for the twelve Qi Zheng Si Yu life palaces |
+
+The service is free and requires no installation, login or API key:
+
+```
+https://goodstar.app/mcp
+```
+
+![A Qi Zheng Si Yu chart by GoodStar](assets/chart.png)
+
+## Example prompts
+
+The birth details below are examples. Replace them with actual details.
+
+1. Female, born in Hong Kong on 17 May 1990 at 14:30. Cast a BaZi chart, quote the classical texts, and assess its structure, favourable elements and suitable occupations.
+2. Cast a Zi Wei Dou Shu chart for the same birth, quote the classical texts, and assess the marriage and wealth palaces.
+3. Cast a Qi Zheng Si Yu chart for the same birth, quote the classical texts, and assess the life, marriage and career palaces.
+4. Assess career by BaZi, Zi Wei Dou Shu and Qi Zheng Si Yu, and compare the three.
+5. List the shensha in the Qi Zheng Si Yu chart, quoting the source and meaning of each.
+6. Determine the Qi Zheng Si Yu life palace, then read the latest weekly forecast for it.
+7. Explain Zi Qi (紫炁) with quotations from the classical texts, and list the differing accounts.
+
+A passage available to the AI, on the marriage palace in Qi Zheng Si Yu:
+
+> 妻妾一宫与命宫相对，又曰西没宫。看此宫有何星曜，若见金、木、水星，则主美貌，夫妇和睦。
+>
+> The palace of wives stands opposite the life palace and is also called the setting palace. See which stars occupy it: with Venus, Jupiter or Mercury, the spouse is handsome and the couple live in harmony.
+>
+> *Xing Xue Da Cheng* (《星學大成》), volume 6
+
+## Connecting
+
+The server URL is `https://goodstar.app/mcp`. The transport is Streamable HTTP, and no authentication is required.
+
+### Web and desktop applications
+
+| Tool | Where to add the server |
+|---|---|
+| Claude | [Connectors](https://claude.ai/customize/connectors) page, add a custom connector |
+| ChatGPT | [Plugins](https://chatgpt.com/plugins) page, plus button, **Add custom MCP server**, then **Create as a plugin** |
+| WorkBuddy | Connectors in the left sidebar, then custom connector at the top right |
+| Cherry Studio | Settings, MCP servers, add, import from JSON, or choose the `streamableHttp` type |
+| Dify | Tools, MCP, add an MCP server (HTTP) |
+| TRAE | MCP Servers management, add manually |
+| Qoder | Settings, MCP, My Servers, **+ Add** |
+| Cursor | Edit `mcp.json` |
+| Cline | Edit the MCP settings file |
+| VS Code | Run **MCP: Add Server** from the Command Palette |
+
+### Command-line tools
+
+```bash
+# Claude Code
+claude mcp add --transport http goodstar https://goodstar.app/mcp
+
+# Codex
+codex mcp add goodstar --url https://goodstar.app/mcp
+
+# Gemini CLI
+gemini mcp add --transport http goodstar https://goodstar.app/mcp
+
+# Qwen Code
+qwen mcp add --transport http goodstar https://goodstar.app/mcp
+
+# Kimi CLI
+kimi mcp add --transport http goodstar https://goodstar.app/mcp
+
+# CodeBuddy Code
+codebuddy mcp add --scope user --transport http goodstar https://goodstar.app/mcp
+```
+
+### JSON configuration
+
+For Cursor, TRAE and Qoder:
+
+```json
+{
+  "mcpServers": {
+    "goodstar": {
+      "url": "https://goodstar.app/mcp"
+    }
+  }
+}
+```
+
+For WorkBuddy and CodeBuddy, which need `type`:
+
+```json
+{
+  "mcpServers": {
+    "goodstar": {
+      "type": "http",
+      "url": "https://goodstar.app/mcp"
+    }
+  }
+}
+```
+
+For Cherry Studio and Cline:
+
+```json
+{
+  "mcpServers": {
+    "goodstar": {
+      "type": "streamableHttp",
+      "url": "https://goodstar.app/mcp"
+    }
+  }
+}
+```
+
+Other MCP clients that support Streamable HTTP can use the same URL.
+
+## Charts
+
+| Chart | Contents |
+|---|---|
+| BaZi | Four pillars, day master, ten gods, hidden stems, nayin, twelve growth stages, ten-year luck cycles |
+| Zi Wei Dou Shu | Twelve palaces, major and minor stars, brightness, birth-year transformations, ten-year limits, soul and body masters, five-element class |
+| Qi Zheng Si Yu | Life and body degrees, lord of life, palace and lunar mansion of eleven luminaries, motion, strength, dignities, transformations, shensha, twelve palaces, aspects, and a chart image |
+
+- Charts are computed by a program, not worked out by the AI. Positions of the Sun, Moon and five planets come from an ephemeris.
+- Birth times are converted to true solar time from the coordinates, historical time zone and daylight saving rules of the birthplace.
+- The Qi Zheng Si Yu calculation was checked against the forty Yuan-dynasty charts in *Zheng's Star Cases* (《鄭氏星案》). The life palace matches in all forty, and the life degree is within two degrees in thirty-nine. See [qizheng-data](https://github.com/goodstar-app/qizheng-data).
+- Chart system, life palace method, late-zi-hour rule and other settings can be specified.
+
+## Encyclopedia
+
+Articles in the [encyclopedia](https://goodstar.app/wiki?utm_source=github) name the classical texts they rely on and list differing accounts side by side. The encyclopedia is still growing, and new pages need no update on your side.
+
+| Section | Contents |
+|---|---|
+| BaZi | Five elements, stems and branches, combinations and clashes, shensha, structures, favourable elements, ten gods, luck cycles, career, wealth, marriage, children, study |
+| Zi Wei Dou Shu | Fourteen major stars, four transformations, twelve palaces, patterns, schools, ten-year and annual limits, compatibility |
+| Qi Zheng Si Yu | History, books, how to read a chart, glossary, eleven luminaries, 28 lunar mansions, twelve palaces, charting methods, classical tables, weekly forecasts |
+| Da Liu Ren | Casting method, nine methods, twelve generals, worked examples, glossary |
+| 2027, year of the Goat | Forecasts for the twelve animal signs, Tai Sui |
+
+Main sources: 《星學大成》《張果星宗》《鄭氏星案》《三命通會》《淵海子平》《子平真詮》《滴天髓》《紫微斗數全書》《六壬大全》.
+
+## Tables of classical rules
+
+Compiled from *Zhang Guo Xing Zong* (《張果星宗》) and *Xing Xue Da Cheng* (《星學大成》). Each entry gives the values, the original text, volume, chapter and a Wikisource link.
+
+| Table | Entries |
+|---|---|
+| Star patterns (星格) | 151 |
+| Shensha (神煞) | 106 |
+| Transformed stars (化曜) | 47 |
+| Helpers and adversaries (用恩仇難) | 14 |
+| Dignities (廟旺) | 6 |
+| Major limits (大限) | 4 |
+
+## Weekly forecast
+
+The [weekly forecast](https://goodstar.app/qizheng/weekly?utm_source=github) covers work, money, love, health and points to watch for each of the twelve Qi Zheng Si Yu life palaces, and lists the planetary events behind it. After casting a chart, the AI can read the matching section.
+
+RSS, in Chinese: [weekly forecast](https://goodstar.app/zh-CN/qizheng/weekly/feed.xml), [new articles](https://goodstar.app/zh-CN/feed.xml).
+
+## Tools
+
+| Name | Purpose |
+|---|---|
+| `qizheng_chart` | Cast a Qi Zheng Si Yu chart |
+| `bazi_chart` | Cast a BaZi chart |
+| `ziwei_chart` | Cast a Zi Wei Dou Shu chart |
+| `search` | Search the encyclopedia and classical tables |
+| `fetch` | Read the full text of a page |
+
+All five tools are read-only. A chart needs a Gregorian birth date, a time and a gender. Da Liu Ren is covered by articles only. Results and articles are in Chinese, which the AI can translate. Searches should be in Chinese.
+
+## Limits
+
+- Up to 5,000 calls per day from one network.
+- The tools do not accept names, and birth data is not written to server logs. Opening `links.page` from a result saves that chart on the GoodStar website so that it can be displayed.
+- The tools return chart data and reference texts. Interpretations are written by the AI you use and are for reference only.
+- Terms for quoting data, articles and chart images are on the [citation page](https://goodstar.app/zh-CN/citation?utm_source=github) (in Chinese).
+
+## Contact
+
+Open a GitHub issue or write to support@goodstar.app.
+
+Provided by [GoodStar](https://goodstar.app/?utm_source=github).
