@@ -23,6 +23,16 @@ https://goodstar.app/mcp
 
 ![A Qi Zheng Si Yu chart by GoodStar](assets/chart.png)
 
+## Ways to use it
+
+| Option | Suitable for |
+|---|---|
+| [MCP only](#connecting) | Casting charts, consulting the classical texts, weekly forecasts |
+| [MCP and Skill](#skill) (recommended) | The above, with rules for analysis, quotation and checking |
+| [URLs](#without-mcp) | AI tools that cannot be configured with MCP |
+
+Connecting the MCP server does not install the Skill. Install it separately.
+
 ## Example prompts
 
 The birth details below are examples. Replace them with actual details.
