@@ -32,7 +32,7 @@ The birth details below are examples. Replace them with actual details.
 3. Cast a Qi Zheng Si Yu chart for the same birth, quote the classical texts, and assess the life, marriage and career palaces.
 4. Assess career by BaZi, Zi Wei Dou Shu and Qi Zheng Si Yu, and compare the three.
 5. List the shensha in the Qi Zheng Si Yu chart, quoting the source and meaning of each.
-6. Determine the Qi Zheng Si Yu life palace, then look up next week's forecast for it.
+6. Determine the Qi Zheng Si Yu life palace and the origin star, then look up next week's forecast for both.
 7. Explain Zi Qi (紫炁) with quotations from the classical texts, and list the differing accounts.
 
 A passage available to the AI, on the marriage palace in Qi Zheng Si Yu:
@@ -200,6 +200,11 @@ Compiled from *Zhang Guo Xing Zong* (《張果星宗》) and *Xing Xue Da Cheng*
 ## Weekly forecast
 
 The [weekly forecast](https://goodstar.app/qizheng/weekly?utm_source=github) covers work, money, love, health and points to watch for each of the twelve Qi Zheng Si Yu life palaces, and lists the planetary events behind it. After casting a chart, the AI can look up this week or next week with `weekly_fortune`, which reports when a week has not been published.
+
+Each issue has two parts:
+
+- **By life palace**, for the twelve palaces. The lord mentioned in the text is the life palace lord (命宮主), the ruler of the branch where the life palace falls.
+- **By origin star** (命元星): the ruler of the mansion holding the life degree for daytime births, or the body degree for night-time births.
 
 RSS, in Chinese: [weekly forecast](https://goodstar.app/zh-CN/qizheng/weekly/feed.xml), [new articles](https://goodstar.app/zh-CN/feed.xml).
 

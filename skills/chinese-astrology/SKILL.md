@@ -4,7 +4,7 @@ description: 八字、紫微斗数、七政四余排盘与解读，引用古籍�
 compatibility: 需要连接 GoodStar MCP（https://goodstar.app/mcp），或能够打开网址。Requires the GoodStar MCP server or web access.
 metadata:
   author: GoodStar
-  version: "1.0.0"
+  version: "1.1.0"
 ---
 
 # 命理排盘与解读
@@ -55,11 +55,12 @@ metadata:
 
 以 `fetch` 读取时，路径前加 `/zh-CN`。
 
-## 七政四余的几个名称
+## 命宫主与命元星
 
-- **命宫宫主**：命宫所在之支的主星，取 `palaces[]` 中 `house` 为命宫的一项的 `ruler`。
-- **命元星**：昼生取命度所在宿的主星，夜生取身度所在宿的主星，即 `origin`。
-- **`lifeLord`**：排盘程序论命所取的主星，依设置取命宫宫主或命元星。引用时写明是哪一种，不单写「命主」。
+- **命宫主**：命宫所在之支的主星，取 `palaces[]` 中 `house` 为命宫的一项的 `ruler`。
+- **命元星**：昼生取命度所在宿的主星，夜生取身度所在宿的主星，取 `origin`。
+- **`lifeLord`**：排盘程序论命所取的主星，默认取命元星。
+- 两者常为不同的星。回答时分别称为命宫主与命元星，不单写「命主」，并向用户说明两者的含义。
 
 ## 引用古籍
 
@@ -82,8 +83,10 @@ metadata:
 
 ## 每周运势
 
-1. 以 `qizheng_chart` 取得命宫地支，即 `life.palace`。命宫并非生日星座。
-2. 以 `weekly_fortune` 查询，`week` 为 0 即本周，1 即下周，`palace` 填命宫地支。
+每周运势分为两种：命宫运势按十二命宫写，文中所称命主即命宫主；命元星运势按命元星写。两种都要给出，分别标明。
+
+1. 以 `qizheng_chart` 取得命宫地支 `life.palace` 与命元星 `origin`。命宫并非生日星座。
+2. 以 `weekly_fortune` 查询，`week` 为 0 即本周，1 即下周，`palace` 填命宫地支，`star` 填命元星。
 3. 回答时写明起止日期。`published` 为 `false` 的，告知该周尚无内容，不以其他日期的内容代替。
 
 未连接 MCP 的，读取 `/qizheng/weekly`，按起止日期选取。
