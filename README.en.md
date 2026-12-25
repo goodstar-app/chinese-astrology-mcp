@@ -147,7 +147,7 @@ Assess character, career and marriage with quotations from the classical texts, 
 | Search the encyclopedia and classical tables, in Chinese | `https://goodstar.app/.well-known/search?q=TEXT&lang=zh-TW` |
 | Full text of an article (Markdown) | Add `.md` to a page address, such as `https://goodstar.app/zh-TW/qizheng/houses/spouse.md` |
 
-Up to 200 charts per day from one network. All parameters are listed in the [API reference](https://goodstar.app/zh-TW/chart-api?utm_source=github) (in Chinese).
+Up to 5,000 calls per day from one network. All parameters are listed in the [API reference](https://goodstar.app/zh-TW/chart-api?utm_source=github) (in Chinese).
 
 ## Charts
 

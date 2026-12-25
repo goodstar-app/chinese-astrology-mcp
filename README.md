@@ -145,7 +145,7 @@ https://goodstar.app/zh-CN/wiki.md
 | 搜索命理百科与古籍数表 | `https://goodstar.app/.well-known/search?q=搜索文字&lang=zh-CN` |
 | 读取文章全文（Markdown） | 网页地址后加 `.md`，例如 `https://goodstar.app/zh-CN/qizheng/houses/spouse.md` |
 
-同一网络每日最多排盘 200 次，全部参数见[接口说明](https://goodstar.app/zh-CN/chart-api?utm_source=github)。
+同一网络每日最多调用 5000 次，全部参数见[接口说明](https://goodstar.app/zh-CN/chart-api?utm_source=github)。
 
 ## 排盘内容
 
