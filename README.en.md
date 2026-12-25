@@ -32,7 +32,7 @@ The birth details below are examples. Replace them with actual details.
 3. Cast a Qi Zheng Si Yu chart for the same birth, quote the classical texts, and assess the life, marriage and career palaces.
 4. Assess career by BaZi, Zi Wei Dou Shu and Qi Zheng Si Yu, and compare the three.
 5. List the shensha in the Qi Zheng Si Yu chart, quoting the source and meaning of each.
-6. Determine the Qi Zheng Si Yu life palace, then read the latest weekly forecast for it.
+6. Determine the Qi Zheng Si Yu life palace, then look up next week's forecast for it.
 7. Explain Zi Qi (紫炁) with quotations from the classical texts, and list the differing accounts.
 
 A passage available to the AI, on the marriage palace in Qi Zheng Si Yu:
@@ -126,6 +126,14 @@ For Cherry Studio and Cline:
 
 Other MCP clients that support Streamable HTTP can use the same URL.
 
+## Skill
+
+[`chinese-astrology`](skills/chinese-astrology/SKILL.md) is a companion Agent Skill. It sets out how the AI should cast charts, consult the classical texts and answer, and requires chart data, quotations, explanations and inferences to be listed separately. It works with Claude Code, Codex, Cursor and other tools that support Agent Skills.
+
+```bash
+npx skills add goodstar-app/chinese-astrology-mcp
+```
+
 ## Without MCP
 
 Web versions of AI tools that offer no MCP settings but can open a URL may use the chart API instead. It needs no installation, login or key. Copy the text below, replace the birth details and send it:
@@ -191,7 +199,7 @@ Compiled from *Zhang Guo Xing Zong* (《張果星宗》) and *Xing Xue Da Cheng*
 
 ## Weekly forecast
 
-The [weekly forecast](https://goodstar.app/qizheng/weekly?utm_source=github) covers work, money, love, health and points to watch for each of the twelve Qi Zheng Si Yu life palaces, and lists the planetary events behind it. After casting a chart, the AI can read the matching section.
+The [weekly forecast](https://goodstar.app/qizheng/weekly?utm_source=github) covers work, money, love, health and points to watch for each of the twelve Qi Zheng Si Yu life palaces, and lists the planetary events behind it. After casting a chart, the AI can look up this week or next week with `weekly_fortune`, which reports when a week has not been published.
 
 RSS, in Chinese: [weekly forecast](https://goodstar.app/zh-CN/qizheng/weekly/feed.xml), [new articles](https://goodstar.app/zh-CN/feed.xml).
 
@@ -202,10 +210,11 @@ RSS, in Chinese: [weekly forecast](https://goodstar.app/zh-CN/qizheng/weekly/fee
 | `qizheng_chart` | Cast a Qi Zheng Si Yu chart |
 | `bazi_chart` | Cast a BaZi chart |
 | `ziwei_chart` | Cast a Zi Wei Dou Shu chart |
+| `weekly_fortune` | Get the weekly forecast for a given week |
 | `search` | Search the encyclopedia and classical tables |
 | `fetch` | Read the full text of a page |
 
-All five tools are read-only. A chart needs a Gregorian birth date, a time and a gender. Da Liu Ren is covered by articles only. Results and articles are in Chinese, which the AI can translate. Searches should be in Chinese.
+All six tools are read-only. A chart needs a Gregorian birth date, a time and a gender. Da Liu Ren is covered by articles only. Results and articles are in Chinese, which the AI can translate. Searches should be in Chinese.
 
 ## Limits
 

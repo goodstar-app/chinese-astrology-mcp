@@ -32,7 +32,7 @@ https://goodstar.app/mcp
 3. 依同一出生資料排七政四餘命盤，引用古籍原文，判斷命宮、夫妻宮與官祿宮的吉凶。
 4. 分別依八字、紫微斗數、七政四餘判斷事業，並比較三者的異同。
 5. 列出七政四餘命盤中的神煞，逐項引用古籍原文，說明各主何事。
-6. 排定七政四餘命宮後，讀取該命宮最新一期的每週運勢。
+6. 排定七政四餘命宮後，查詢該命宮下週的運勢。
 7. 引用古籍原文，說明紫炁為何星，並列出各書的異說。
 
 AI 可檢索的古籍原文，以七政四餘夫妻宮為例：
@@ -124,6 +124,14 @@ codebuddy mcp add --scope user --transport http goodstar https://goodstar.app/mc
 
 其他支援 Streamable HTTP 的 MCP 用戶端，亦可使用上述網址。
 
+## Skill
+
+[`chinese-astrology`](skills/chinese-astrology/SKILL.md) 為配套的 Agent Skill，規定 AI 排盤、查閱古籍與作答的步驟，並要求將命盤數據、古籍原文、釋義與推斷分別列出。適用於 Claude Code、Codex、Cursor 等支援 Agent Skills 的工具。
+
+```bash
+npx skills add goodstar-app/chinese-astrology-mcp
+```
+
 ## 不支援 MCP 時的使用方法
 
 網頁版 AI 未提供 MCP 設定，但能夠開啟網址的，可使用排盤接口，無須安裝、登入或金鑰。複製以下文字，替換出生資料後傳送：
@@ -189,7 +197,7 @@ https://goodstar.app/zh-TW/wiki.md
 
 ## 每週運勢
 
-[每週運勢](https://goodstar.app/qizheng/weekly?utm_source=github)每週一期，按七政四餘十二命宮寫工作、財運、感情、健康與須留意之事，並列出所據的天象。AI 排定命宮後，可讀取相應段落。
+[每週運勢](https://goodstar.app/qizheng/weekly?utm_source=github)每週一期，按七政四餘十二命宮寫工作、財運、感情、健康與須留意之事，並列出所據的天象。AI 排定命宮後，可以 `weekly_fortune` 查詢本週或下週的內容，尚未發布的一週回傳未發布。
 
 RSS 訂閱：[每週運勢](https://goodstar.app/zh-TW/qizheng/weekly/feed.xml)、[最新文章](https://goodstar.app/zh-TW/feed.xml)。
 
@@ -200,10 +208,11 @@ RSS 訂閱：[每週運勢](https://goodstar.app/zh-TW/qizheng/weekly/feed.xml)�
 | `qizheng_chart` | 七政四餘排盤 |
 | `bazi_chart` | 八字排盤 |
 | `ziwei_chart` | 紫微斗數排盤 |
+| `weekly_fortune` | 依週次取每週運勢 |
 | `search` | 搜尋命理百科與古籍數表 |
 | `fetch` | 讀取全文 |
 
-五個工具均為唯讀。排盤須提供公曆出生日期、時間與性別。大六壬只提供文章，不提供排盤。
+六個工具均為唯讀。排盤須提供公曆出生日期、時間與性別。大六壬只提供文章，不提供排盤。
 
 ## 使用說明
 
