@@ -124,6 +124,29 @@ codebuddy mcp add --scope user --transport http goodstar https://goodstar.app/mc
 
 其他支持 Streamable HTTP 的 MCP 客户端，亦可使用上述地址。
 
+## 不支持 MCP 时的使用方法
+
+网页版 AI 未提供 MCP 设置，但能够打开网址的，可使用排盘接口，无须安装、登录或密钥。复制以下文字，替换出生资料后发送：
+
+```text
+请打开以下网址取得命盘：
+https://goodstar.app/api/v1/chart?date=1990-05-17&time=14:30&gender=female&place=Hong+Kong
+
+再从命理百科目录中选读相关文章：
+https://goodstar.app/zh-CN/wiki.md
+
+引用古籍原文，判断性格、事业与婚姻，并注明书名与卷次。
+```
+
+| 用途 | 网址 |
+|---|---|
+| 三种命盘的数据（JSON） | `https://goodstar.app/api/v1/chart?出生资料` |
+| 七政四余盘图（PNG） | `https://goodstar.app/api/v1/plate.png?出生资料` |
+| 搜索命理百科与古籍数表 | `https://goodstar.app/.well-known/search?q=搜索文字&lang=zh-CN` |
+| 读取文章全文（Markdown） | 网页地址后加 `.md`，例如 `https://goodstar.app/zh-CN/qizheng/houses/spouse.md` |
+
+同一网络每日最多排盘 200 次，全部参数见[接口说明](https://goodstar.app/zh-CN/chart-api?utm_source=github)。
+
 ## 排盘内容
 
 | 命盘 | 返回内容 |

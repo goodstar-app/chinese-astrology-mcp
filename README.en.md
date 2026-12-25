@@ -126,6 +126,29 @@ For Cherry Studio and Cline:
 
 Other MCP clients that support Streamable HTTP can use the same URL.
 
+## Without MCP
+
+Web versions of AI tools that offer no MCP settings but can open a URL may use the chart API instead. It needs no installation, login or key. Copy the text below, replace the birth details and send it:
+
+```text
+Open this URL to get the birth chart:
+https://goodstar.app/api/v1/chart?date=1990-05-17&time=14:30&gender=female&place=Hong+Kong
+
+Then choose the relevant articles from this encyclopedia index (in Chinese):
+https://goodstar.app/zh-TW/wiki.md
+
+Assess character, career and marriage with quotations from the classical texts, citing book and volume.
+```
+
+| Purpose | URL |
+|---|---|
+| Data for all three charts (JSON) | `https://goodstar.app/api/v1/chart?BIRTH_DETAILS` |
+| Qi Zheng Si Yu chart image (PNG) | `https://goodstar.app/api/v1/plate.png?BIRTH_DETAILS` |
+| Search the encyclopedia and classical tables, in Chinese | `https://goodstar.app/.well-known/search?q=TEXT&lang=zh-TW` |
+| Full text of an article (Markdown) | Add `.md` to a page address, such as `https://goodstar.app/zh-TW/qizheng/houses/spouse.md` |
+
+Up to 200 charts per day from one network. All parameters are listed in the [API reference](https://goodstar.app/zh-TW/chart-api?utm_source=github) (in Chinese).
+
 ## Charts
 
 | Chart | Contents |

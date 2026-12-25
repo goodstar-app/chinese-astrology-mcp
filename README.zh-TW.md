@@ -124,6 +124,29 @@ codebuddy mcp add --scope user --transport http goodstar https://goodstar.app/mc
 
 其他支援 Streamable HTTP 的 MCP 用戶端，亦可使用上述網址。
 
+## 不支援 MCP 時的使用方法
+
+網頁版 AI 未提供 MCP 設定，但能夠開啟網址的，可使用排盤接口，無須安裝、登入或金鑰。複製以下文字，替換出生資料後傳送：
+
+```text
+請開啟以下網址取得命盤：
+https://goodstar.app/api/v1/chart?date=1990-05-17&time=14:30&gender=female&place=Hong+Kong
+
+再從命理百科目錄中選讀相關文章：
+https://goodstar.app/zh-TW/wiki.md
+
+引用古籍原文，判斷性格、事業與婚姻，並註明書名與卷次。
+```
+
+| 用途 | 網址 |
+|---|---|
+| 三種命盤的數據（JSON） | `https://goodstar.app/api/v1/chart?出生資料` |
+| 七政四餘盤圖（PNG） | `https://goodstar.app/api/v1/plate.png?出生資料` |
+| 搜尋命理百科與古籍數表 | `https://goodstar.app/.well-known/search?q=搜尋文字&lang=zh-TW` |
+| 讀取文章全文（Markdown） | 網頁網址後加 `.md`，例如 `https://goodstar.app/zh-TW/qizheng/houses/spouse.md` |
+
+同一網路每日最多排盤 200 次，全部參數見[接口說明](https://goodstar.app/zh-TW/chart-api?utm_source=github)。
+
 ## 排盤內容
 
 | 命盤 | 回傳內容 |
