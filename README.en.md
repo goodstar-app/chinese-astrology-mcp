@@ -1,6 +1,6 @@
 # GoodStar MCP: BaZi, Zi Wei Dou Shu and Qi Zheng Si Yu
 
-[简体中文](README.md)｜English
+[简体中文](README.md)｜[繁體中文](README.zh-TW.md)｜English
 
 **GoodStar turns your AI into an expert in Chinese astrology**
 

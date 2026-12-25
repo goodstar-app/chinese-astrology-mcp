@@ -1,6 +1,6 @@
 # GoodStar 命理 MCP：八字、紫微斗数、七政四余
 
-简体中文｜[English](README.en.md)
+简体中文｜[繁體中文](README.zh-TW.md)｜[English](README.en.md)
 
 **GoodStar 让你的 AI 化身为命理专家**
 
