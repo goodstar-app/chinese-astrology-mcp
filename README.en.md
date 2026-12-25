@@ -53,6 +53,38 @@ A passage available to the AI, on the marriage palace in Qi Zheng Si Yu:
 >
 > *Xing Xue Da Cheng* (《星學大成》), volume 6
 
+## Example answer
+
+An excerpt from an AI answer to prompt 1, following the steps in the Skill, translated from Chinese.
+
+**Chart**
+
+| | Year | Month | Day | Hour |
+|---|---|---|---|---|
+| Pillar | 庚午 | 辛巳 | 壬午 | 丁未 |
+| Ten god of the stem | Indirect Resource | Direct Resource | Day Master | Direct Wealth |
+
+**Classical texts**
+
+> 旺则宜泄宜伤，衰则喜帮喜助，子平之理也。
+>
+> A strong Day Master should be drained and spent; a weak one welcomes support and aid. Such is the principle of Zi Ping.
+>
+> *Di Tian Sui* (《滴天髓》), original note on strength and weakness
+
+> 若财多身弱，柱无印助，财少身强，柱有比劫，太过不及，皆不为福。
+>
+> Much wealth with a weak Day Master and no Resource to help, or little wealth with a strong Day Master and rival stars present: excess and deficiency alike bring no fortune.
+>
+> *San Ming Tong Hui* (《三命通會》), volume 6, on Direct Wealth
+
+**Inference**
+
+- **Structure**: the metal stem 庚 hidden in the month branch 巳 appears in the year stem, giving an Indirect Resource structure.
+- **Strength**: the water Day Master 壬 is born in a fire month and has no root in the four branches. It relies on the two Resource stems 庚 and 辛, and is weak.
+- **Favourable elements**: metal first, then water. Fire and earth are already heavy and unfavourable.
+- **Occupations**: with both Resource stars visible, work that rests on qualifications suits, such as teaching, research, publishing and administration. With a weak Day Master and visible wealth, employment or partnership is preferable to borrowing alone to start a business.
+
 ## Connecting
 
 The server URL is `https://goodstar.app/mcp`. The transport is Streamable HTTP, and no authentication is required.
@@ -237,6 +269,10 @@ All six tools are read-only. A chart needs a Gregorian birth date, a time and a 
 - The tools do not accept names, and birth data is not written to server logs. Opening `links.page` from a result saves that chart on the GoodStar website so that it can be displayed.
 - The tools return chart data and reference texts. Interpretations are written by the AI you use and are for reference only.
 - Terms for quoting data, articles and chart images are on the [citation page](https://goodstar.app/zh-CN/citation?utm_source=github) (in Chinese).
+
+## Licence
+
+The documentation, connection settings and Skill are under the [MIT License](LICENSE). The chart service, encyclopedia, classical tables and chart images are not covered; see the [citation page](https://goodstar.app/zh-CN/citation?utm_source=github) (in Chinese).
 
 ## Contact
 
