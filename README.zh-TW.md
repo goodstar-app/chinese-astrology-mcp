@@ -2,6 +2,8 @@
 
 [简体中文](README.md)｜繁體中文｜[English](README.en.md)
 
+[![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/goodstar-app/chinese-astrology-mcp)
+
 **GoodStar 讓你的 AI 化身為命理專家**
 
 GoodStar 命理 MCP 為 AI 工具提供八字、紫微斗數與七政四餘排盤，並開放命理百科與古籍數表供其檢索。AI 依出生日期、時間與地點取得命盤後，可引用古籍原文，就性格、事業、財運、婚姻等事項作出判斷，並註明書名與卷次。

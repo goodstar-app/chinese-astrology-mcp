@@ -2,6 +2,8 @@
 
 [简体中文](README.md)｜[繁體中文](README.zh-TW.md)｜English
 
+[![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/goodstar-app/chinese-astrology-mcp)
+
 **GoodStar turns your AI into an expert in Chinese astrology**
 
 GoodStar MCP provides AI tools with chart calculation for BaZi (Four Pillars of Destiny), Zi Wei Dou Shu (Purple Star Astrology) and Qi Zheng Si Yu (Seven Governors and Four Remainders), together with a searchable encyclopedia and tables of classical rules. Given a birth date, time and place, the AI obtains the chart and can assess character, career, wealth and marriage with quotations from the classical texts, citing book and volume.
